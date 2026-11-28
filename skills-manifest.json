@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "packageVersion": "1.0.0",
+  "packageCount": 11,
+  "distribution": "SuperSkills commercial package",
+  "skills": [
+    {"name":"agent-efficiency-engine","package":"agent-efficiency-engine.zip","status":"active"},
+    {"name":"ai-data-analyst","package":"ai-data-analyst.zip","status":"active"},
+    {"name":"ai-research-intelligence","package":"ai-research-intelligence.zip","status":"active"},
+    {"name":"autonomous-ai-agent-builder","package":"autonomous-ai-agent-builder.zip","status":"active"},
+    {"name":"context-engineering-expert","package":"context-engineering-expert.zip","status":"active"},
+    {"name":"knowledge-management-expert","package":"knowledge-management-expert.zip","status":"active"},
+    {"name":"make-automation-expert","package":"make-automation-expert.zip","status":"active"},
+    {"name":"multi-agent-orchestrator","package":"multi-agent-orchestrator.zip","status":"active"},
+    {"name":"n8n-automation-expert","package":"n8n-automation-expert.zip","status":"active"},
+    {"name":"prompt-engineering-expert","package":"prompt-engineering-expert.zip","status":"active"},
+    {"name":"vibe-coding-software-builder","package":"vibe-coding-software-builder.zip","status":"active"}
+  ]
+}
